@@ -585,7 +585,6 @@ body.nav-open { overflow: hidden; }
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius-lg);
-  filter: grayscale(1) contrast(1.05);
 }
 .brides-copy > p { max-width: 50ch; font-size: 1.05rem; }
 
@@ -1079,3 +1078,22 @@ a[href^="tel:"] { white-space: nowrap; }
 .hours-status.is-open::before { background: #3fa45b; box-shadow: 0 0 0 4px rgba(63, 164, 91, .18); }
 .hours-status.is-closed { color: var(--danger); }
 .field-hint { margin: 0; font-size: .8rem; color: var(--muted); }
+
+/* ---------- Valoración de Google ---------- */
+.hero-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: 1.4rem;
+  padding: .45rem .9rem .45rem .7rem;
+  border-radius: 999px;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  font-size: .9rem;
+  text-decoration: none;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.hero-rating:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.hero-rating-stars { color: var(--albero); letter-spacing: .08em; }
+.hero-rating strong { font-weight: 700; }
+.hero-rating { display: flex; width: fit-content; }

@@ -62,9 +62,7 @@ tokes-de-triana/
 
 | Pendiente | Dónde |
 |---|---|
-| **Confirmar que el 657 13 96 52 tiene WhatsApp** | `js/main.js` (`whatsappNumber`) y enlaces `wa.me` |
 | **Lista real de servicios** y, si se quiere, precios | `index.html` + `server/validation.js` (`SERVICES`, debe coincidir con el `<select>`) |
-| **Fotos propias del salón** (ahora son fotos de stock de Unsplash) | `public/img/`: sustituir manteniendo el nombre, en WebP ~900 px |
 | **Datos legales** (titular, NIF, email, plazos), marcados en amarillo | `privacidad.html`, `aviso-legal.html` |
 | **Email**: SMTP para recibir las solicitudes | `.env` (ver `.env.example`) |
 | **Dominio tokesdetriana.com**: registrarlo (si no es vuestro aún), apuntar su DNS al hosting y activar HTTPS. Si se usa `www.`, redirigir a la versión sin `www` (o cambiar las URLs) | Proveedor del dominio y hosting |
