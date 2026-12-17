@@ -72,7 +72,19 @@ tokes-de-triana/
 
 ## Despliegue
 
-Cualquier hosting con Node.js (Render, Railway, Fly.io, un VPS con Nginx…):
+### En Render (recomendado, ya configurado en `render.yaml`)
+
+1. Sube este repositorio a GitHub (privado): `git remote add origin <url>` y `git push -u origin main`.
+2. En render.com: **New → Blueprint**, elige el repositorio y confirma. Render lee `render.yaml`.
+3. En el servicio, pestaña **Environment**, rellena `SMTP_*`, `MAIL_FROM` y `MAIL_TO`.
+4. Pestaña **Settings → Custom Domains**: ya aparecen `tokesdetriana.com` y `www`. Copia los registros DNS que indica Render (un `A` para el dominio y un `CNAME` para `www`) en el panel de tu proveedor de dominio. Render emite el certificado HTTPS solo y redirige `www` al dominio principal.
+5. Plan gratuito: el servicio "se duerme" tras 15 min sin visitas y la primera visita tarda unos 30–50 s. Para una web de negocio conviene el plan Starter (unos 7 $/mes).
+
+### Vista previa estática
+
+`npm run build:preview` genera en `.preview/` una copia sin servidor (formulario por WhatsApp, mapa como enlace) para enseñarla.
+
+### Cualquier otro hosting con Node.js
 
 1. `npm install --omit=dev` y `npm start`.
 2. Definir las variables de `.env.example` en el panel del hosting. Detrás de un proxy, `TRUST_PROXY=1` y `HOST=0.0.0.0`.
