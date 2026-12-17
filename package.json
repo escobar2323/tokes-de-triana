@@ -1,0 +1,19 @@
+{
+  "name": "tokes-de-triana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de Tokes de Triana, peluquería y estética en Triana (Sevilla)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --watch --env-file-if-exists=.env server/index.js",
+    "build:preview": "node scripts/build-preview.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.0"
+  }
+}

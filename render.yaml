@@ -1,0 +1,35 @@
+# Despliegue en Render (https://render.com) como "Blueprint".
+# Los secretos SMTP se rellenan en el panel de Render, nunca aquí.
+services:
+  - type: web
+    name: tokes-de-triana
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    domains:
+      - tokesdetriana.com
+      - www.tokesdetriana.com
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_SECURE
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: MAIL_TO
+        sync: false
