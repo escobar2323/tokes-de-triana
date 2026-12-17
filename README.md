@@ -62,7 +62,6 @@ tokes-de-triana/
 
 | Pendiente | Dónde |
 |---|---|
-| **Confirmar la dirección** (Avda. Santa Cecilia 18, 41010; sale de un directorio online, no de su Instagram) | `index.html` (contacto + JSON-LD), `js/main.js` (`mapEmbedUrl`), páginas legales |
 | **Confirmar que el 657 13 96 52 tiene WhatsApp** | `js/main.js` (`whatsappNumber`) y enlaces `wa.me` |
 | **Lista real de servicios** y, si se quiere, precios | `index.html` + `server/validation.js` (`SERVICES`, debe coincidir con el `<select>`) |
 | **Fotos propias del salón** (ahora son fotos de stock de Unsplash) | `public/img/`: sustituir manteniendo el nombre, en WebP ~900 px |

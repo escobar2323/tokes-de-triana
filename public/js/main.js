@@ -8,9 +8,9 @@ const CONFIG = {
   apiEndpoint: "/api/citas",
   // En la vista previa estática (sin servidor) el formulario se envía por WhatsApp.
   preview: document.documentElement.dataset.mode === "preview",
-  mapsLink: "https://www.google.com/maps/search/?api=1&query=Avenida+Santa+Cecilia+18+41010+Sevilla",
+  mapsLink: "https://www.google.com/maps/search/?api=1&query=Avenida+Santa+Cecilia+9+41010+Sevilla",
   mapEmbedUrl:
-    "https://www.google.com/maps?q=Avenida%20Santa%20Cecilia%2018%2C%2041010%20Sevilla&output=embed",
+    "https://www.google.com/maps?q=Avenida%20Santa%20Cecilia%209%2C%2041010%20Sevilla&output=embed",
 };
 
 /* Horario del salón (0 = domingo … 6 = sábado), en hora de Madrid.
@@ -403,7 +403,7 @@ function initMap() {
     link.textContent = "Abrir en Google Maps";
     button.replaceWith(link);
     const note = $(".map-facade p", map);
-    if (note) note.textContent = "Avda. Santa Cecilia, 18 · 41010 Triana, Sevilla";
+    if (note) note.textContent = "Av. Santa Cecilia, 9 · 41010 Triana, Sevilla";
     return;
   }
   button.addEventListener("click", () => {
