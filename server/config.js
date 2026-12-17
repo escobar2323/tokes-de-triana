@@ -15,4 +15,7 @@ export const config = {
   },
   mailFrom: env.MAIL_FROM || "",
   mailTo: env.MAIL_TO || "",
+  // En producción (Render define RENDER=true) el disco se borra al reiniciar:
+  // sin email configurado, las solicitudes se perderían, así que se rechazan.
+  requireEmail: env.REQUIRE_EMAIL === "true" || env.RENDER === "true",
 };

@@ -319,6 +319,11 @@ function initBookingForm() {
           "success",
           "<strong>¡Solicitud recibida!</strong> Te llamaremos o escribiremos para confirmar el día y la hora."
         );
+      } else if (response.status === 503) {
+        setStatus(
+          "error",
+          'Ahora mismo las citas se gestionan por WhatsApp. Pulsa <strong>Enviar por WhatsApp</strong> (tus datos ya van incluidos) o llámanos al <a href="tel:+34955382103">955 38 21 03</a>.'
+        );
       } else if (response.status === 422 && result.errors) {
         Object.entries(result.errors).forEach(([name, message]) => showError(name, message));
         setStatus("error", "Revisa los campos marcados.");

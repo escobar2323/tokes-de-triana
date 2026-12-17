@@ -33,6 +33,11 @@ app.post(
     if (isSpam) return res.json({ ok: true });
     if (errors) return res.status(422).json({ ok: false, errors });
 
+    if (config.requireEmail && !isMailConfigured()) {
+      console.warn("[citas] Solicitud rechazada: falta configurar el email (SMTP)");
+      return res.status(503).json({ ok: false, message: "Envío online no disponible" });
+    }
+
     const booking = { ...data, receivedAt: new Date().toISOString() };
 
     try {
