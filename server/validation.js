@@ -6,7 +6,7 @@ export const SERVICES = [
   "Uñas: esmalte permanente",
   "Estética: tratamiento facial o corporal",
   "Estética: depilación láser",
-  "Maquillaje: evento o invitada",
+  "Evento: recogido y maquillaje",
   "Novias: peinado y maquillaje",
   "Consulta sobre productos",
   "Otro / no lo tengo claro",
